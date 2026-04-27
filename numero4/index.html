@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora</title>
+</head>
+<body>
+
+<h1>Calculadora</h1>
+
+<script>
+let operacao = prompt("Digite a operação (+, -, *, /):");
+let num1 = parseFloat(prompt("Digite o primeiro número:"));
+let num2 = parseFloat(prompt("Digite o segundo número:"));
+
+let resultado;
+let tipoOperacao;
+
+if (operacao == "+") {
+    resultado = num1 + num2;
+    tipoOperacao = "Soma";
+} else if (operacao == "-") {
+    resultado = num1 - num2;
+    tipoOperacao = "Subtração";
+} else if (operacao == "*") {
+    resultado = num1 * num2;
+    tipoOperacao = "Multiplicação";
+} else if (operacao == "/") {
+    resultado = num1 / num2;
+    tipoOperacao = "Divisão";
+} else {
+    alert("Operação inválida!");
+}
+alert(
+    "Operação: " + tipoOperacao + "\n" +
+    "Cálculo: " + num1 + " " + operacao + " " + num2 + "\n" +
+    "Resultado: " + resultado
+);
+</script>
+
+</body>
+</html>
